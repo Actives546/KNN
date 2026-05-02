@@ -20,8 +20,11 @@ def load_and_preprocess_data(test_size=0.3, random_state=42):
     return {
         'X_train': X_train_scaled,
         'X_test': X_test_scaled,
+        'X_train_original': X_train,
+        'X_test_original': X_test,
         'y_train': y_train,
         'y_test': y_test,
         'target_names': target_names,
-        'scaler': scaler
+        'scaler': scaler,
+        'feature_names': iris.feature_names
     }
